@@ -1,0 +1,26 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Archivo", Arial, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #5c111e;
+  background: #f3f0ec;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 16px 64px;
+}
+
+/* Line breaks in the HTML show as line breaks on the page */
+.text {
+  margin: 0;
+  font: inherit;
+  white-space: pre-line;
+  overflow-wrap: break-word;
+}
